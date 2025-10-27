@@ -1,0 +1,2 @@
+transferId;date;originAccount;destinationAccount;amount;currency
+7af9b5e4-00be-4e98-b999-b00ad44d5aa5;2025-10-21 12:00:00;14874698142821;00111721681527378001;1.00;PEN

@@ -1,0 +1,9 @@
+1. Reader: Lee 10 Transaction del archivo
+2. Processor: Procesa cada Transaction → TransactionResult
+   - Transaction 1 → TransactionResult 1
+   - Transaction 2 → TransactionResult 2
+   - ...
+   - Transaction 10 → TransactionResult 10
+3. Writer: Recibe List<TransactionResult> (los 10 resultados)
+4. Writer: Los guarda en su lista interna
+5. Se repite con el siguiente lote...
